@@ -1,0 +1,66 @@
+/*
+
+filename: Duong Tien Thang
+
+author: Duong Tien Thang
+
+created: Oct 10, 2026
+
+last modified: Oct 10, 2026
+
+description: lab04.html
+
+*/
+
+
+h1 {
+    color: purple;
+}
+
+* {
+    font-family: calibri, sans-serif;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+}
+
+aside p {
+    font-style: italic;
+}
+
+h2 {
+    color: cadetblue;
+    font-size: xx-large;
+}
+
+h3:first-of-type {
+    color: red;
+}
+
+table {
+    border-style: double;
+}
+
+th {
+    border-style: double;
+}
+
+td {
+    border-style: double;
+}
+
+a:link {
+    color: black;
+}
+
+#images {
+    text-align: center;
+}
+
+.special {
+    color: orange;
+    font-weight: bold;
+}
